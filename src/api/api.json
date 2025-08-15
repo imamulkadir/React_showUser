@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "username": "alex",
+    "email": "alex@mail.com",
+    "fullName": "Alex Johnson",
+    "position": "Software Engineer"
+  },
+  {
+    "id": 2,
+    "username": "sophia",
+    "email": "sophia@mail.com",
+    "fullName": "Sophia Carter",
+    "position": "UI/UX Designer"
+  },
+  {
+    "id": 3,
+    "username": "michael",
+    "email": "michael@mail.com",
+    "fullName": "Michael Smith",
+    "position": "Product Manager"
+  },
+  {
+    "id": 4,
+    "username": "linda",
+    "email": "linda@mail.com",
+    "fullName": "Linda Davis",
+    "position": "Data Analyst"
+  },
+  {
+    "id": 5,
+    "username": "david",
+    "email": "david@mail.com",
+    "fullName": "David Thompson",
+    "position": "QA Engineer"
+  },
+  {
+    "id": 6,
+    "username": "emma",
+    "email": "emma@mail.com",
+    "fullName": "Emma White",
+    "position": "Marketing Specialist"
+  },
+  {
+    "id": 7,
+    "username": "jack",
+    "email": "jack@mail.com",
+    "fullName": "Jack Miller",
+    "position": "DevOps Engineer"
+  },
+  {
+    "id": 8,
+    "username": "olivia",
+    "email": "olivia@mail.com",
+    "fullName": "Olivia Wilson",
+    "position": "HR Manager"
+  },
+  {
+    "id": 9,
+    "username": "ethan",
+    "email": "ethan@mail.com",
+    "fullName": "Ethan Brown",
+    "position": "Sales Executive"
+  },
+  {
+    "id": 10,
+    "username": "admin",
+    "email": "admin@mail.com",
+    "fullName": "System Administrator",
+    "position": "Admin"
+  }
+]
